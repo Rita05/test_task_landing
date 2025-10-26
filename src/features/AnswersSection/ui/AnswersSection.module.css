@@ -1,0 +1,133 @@
+.answers-section {
+	backdrop-filter: blur(7px);
+	-webkit-backdrop-filter: blur(7px);
+	background: linear-gradient(211.41deg, rgba(39.82781982421875, 227.58749389648438, 114.93170928955078, 0.16),rgba(69.82771301269531, 205.27500915527344, 22.23812484741211, 0.14) 34%,rgba(38.999996185302734, 221, 208.99998474121094, 0.39) 65%,rgba(4.999999523162842, 176, 213, 0.32) 100%);
+	padding: 36px 10px;
+}
+.answers-container {
+	max-width: 1280px;
+	width: 100%;
+	display: grid;
+	grid-template-columns: 1fr 378px;
+	gap: 0 23px;
+	margin: 0 auto;
+}
+
+.answers-content {
+	min-height: 340px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.answers-content > :last-child {
+	flex-grow: 1;
+}
+
+.answers-title {
+	margin: 0;
+	color: rgba(20, 175, 232, 1);
+	font-family: 'Open Sans', sans-serif;
+	font-size: 26px;
+	font-weight: 700;
+	text-align: left;
+	margin-bottom: 46px;
+}
+
+.answers-list {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	height: 100%;
+	gap: 30px 0;
+}
+
+.answers-list-item {
+	cursor: pointer;
+}
+
+.answers-list-item-question {
+	display: flex;
+  align-items: center;
+  gap: 0 15px;
+  user-select: none;
+}
+
+.answers-list-item-image {
+	width: 23px;
+	height: 23px;
+	transition: transform 0.3s ease;
+}
+
+.answers-list-item[open] .answers-list-item-image {
+  transform: rotate(90deg);
+}
+
+.answers-list-item-question-text {
+	color: rgba(102, 102, 102, 1);
+	font-family: 'Open Sans', sans-serif;
+	font-size: 18px;
+	font-weight: 400;
+	text-align: left;
+	text-decoration-line: underline;
+}
+.answers-list-item[open] .answers-list-item-question-text,
+.answers-list-item-question-text:hover{
+	color: rgba(0, 183, 236, 1);
+}
+
+.answers-list-item-description {
+	padding: 0 0 0 50px;
+	color: rgba(102, 102, 102, 1);
+	font-family: 'Open Sans', sans-serif;
+	font-size: 18px;
+	font-weight: 400;
+	text-align: left;
+	transform: scaleY(0);
+  transform-origin: top;
+  visibility: hidden;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.answers-list-item[open] .answers-list-item-description{
+	opacity: 1;
+  transform: scaleY(1);
+  visibility: visible;
+}
+
+.answers-list-item-description ul {
+	display: flex;
+	flex-flow: column;
+	gap: 10px 0;
+	padding: 0 0 0 20px;
+	margin: 0;
+}
+
+.answers-list-image {
+	width: 378px;
+	height: 321px;
+}
+
+@media (max-width: 768px){
+	.answers-container {
+		grid-template-columns: 1fr;
+	}
+
+	.answers-list-image {
+		display: none;
+	}
+
+	.answers-title {
+		margin: 0 0 21px;
+	}
+	.answers-list {
+		gap: 21px 0;
+	}
+
+	.answers-list-item-question{
+		gap: 0 7px;
+	}
+	.answers-content {
+		min-height: auto;
+	}
+}

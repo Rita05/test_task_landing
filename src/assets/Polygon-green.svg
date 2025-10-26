@@ -1,0 +1,38 @@
+<svg viewBox="0 0 68 76" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="68.000000" height="76.000000" fill="none" customFrame="#000000">
+	<defs>
+		<g id="pixso_custom_effect_0">
+			<effect visibility="visible" effectType="backgroundBlur" saturation="0" stdDeviation="12" />
+			<effect x="0.000000" y="4.000000" visibility="visible" fill="rgb(0,0,0)" fill-opacity="0.100000001" effectType="dropShadow" stdDeviation="4" radius="0" />
+		</g>
+		<filter id="filter_0" width="68.000000" height="76.000000" x="0.000000" y="0.000000" filterUnits="userSpaceOnUse" customEffect="url(#pixso_custom_effect_0)" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix" />
+			<feColorMatrix result="hardAlpha" in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0 " />
+			<feOffset dx="0.000000" dy="4.000000" in="hardAlpha" />
+			<feGaussianBlur stdDeviation="1.33333337" />
+			<feComposite k2="-1" k3="1" in2="hardAlpha" operator="out" />
+			<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0 " />
+			<feBlend result="effect_dropShadow_1" in2="BackgroundImageFix" mode="normal" />
+			<feBlend result="shape" in="SourceGraphic" in2="effect_dropShadow_1" mode="normal" />
+		</filter>
+		<clipPath id="outline_mask_0" transform="matrix(1,0,0,1,-0,-0)">
+			<path d="M34 68L63.4449 51L63.4449 17L34 0L4.55513 17L4.55513 51L34 68Z" fill="rgb(255,255,255)" fill-rule="evenodd" />
+		</clipPath>
+		<linearGradient id="paint_linear_0" x1="64.5173645" x2="9.32638931" y1="58.4375" y2="5.19443893" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(105,182,39)" offset="0.0145959053" stop-opacity="0.620000005" />
+			<stop stop-color="rgb(209.978,253.088,176.107)" offset="1" stop-opacity="0.409999996" />
+		</linearGradient>
+		<linearGradient id="paint_linear_1" x1="9.62153053" x2="47.3993073" y1="7.14235878" y2="68.0000076" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(255,255,255)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(0,0,0)" offset="1" stop-opacity="0" />
+		</linearGradient>
+	</defs>
+	<g data-pixso-skip-parse="true">
+		<foreignObject width="68.000000" height="76.000000" x="0.000000" y="0.000000">
+			<div xmlns="http://www.w3.org/1999/xhtml" style="clip-path:url(#outline_mask_0);height:100%;backdrop-filter:blur(6.000000px);width:100%;-webkit-backdrop-filter:blur(6.000000px);" />
+		</foreignObject>
+	</g>
+	<g filter="url(#filter_0)">
+		<path id="Polygon 46" d="M63.4449 17L63.4449 51L34 68L4.55513 51L4.55513 17L34 0L63.4449 17Z" fill="url(#paint_linear_0)" fill-rule="evenodd" />
+		<path id="Polygon 46" d="M63.4449 17L63.4449 51L34 68L4.55513 51L4.55513 17L34 0L63.4449 17ZM34 2.3094L61.4449 18.1547L61.4449 49.8453L34 65.6906L6.55513 49.8453L6.55513 18.1547L34 2.3094Z" fill="url(#paint_linear_1)" fill-opacity="0.5" fill-rule="evenodd" />
+	</g>
+</svg>
