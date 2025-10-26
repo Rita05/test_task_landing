@@ -154,6 +154,6 @@
 	}
 	.buttons-group button {
 		width: 295px !important;
-		white-space: nowrap;
+		padding: 0 !important;
 	}
 }

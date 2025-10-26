@@ -25,7 +25,7 @@ export const LivePostsSwiper = (props: PostsSwiperProps) => {
 			modules={[Navigation]}
 			navigation
 			loop={true}
-			className={s['livepost-slide-swiper']}
+			className={s['livepost-swiper']}
 			breakpoints={{
 				0: {
 					slidesPerView: 1,
